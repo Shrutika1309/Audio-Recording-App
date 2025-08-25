@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <!-- Centered Header -->
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:padding="16dp"
+        android:text="Audio Recorder"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/header_gradient" />
+
+    <!-- Record Control Buttons -->
+    <LinearLayout
+        android:id="@+id/controlsLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvHeader"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center">
+
+
+        <ImageButton
+            android:id="@+id/btnRecord"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@android:drawable/ic_btn_speak_now"
+            android:background="@drawable/record_button_bg"
+            android:contentDescription="Record"
+            android:padding="8dp"
+            />
+
+        <ImageButton
+            android:id="@+id/btnPause"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/pause_button"
+            android:backgroundTint="#7E57C2"
+            android:contentDescription="Pause"
+            android:focusable="false"
+            android:clickable="true"
+            android:duplicateParentState="true"
+            android:foreground="@null" />
+
+        <ImageButton
+            android:id="@+id/btnStop"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/stop_button"
+            android:backgroundTint="#D32F2F"
+            android:contentDescription="Stop"
+            android:focusable="false"
+            android:clickable="true"
+            android:duplicateParentState="true"
+            android:foreground="@null" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recordingsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/controlsLayout"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"
+        android:background="#ECE6F0"
+        android:padding="12dp" />
+</RelativeLayout>
+
